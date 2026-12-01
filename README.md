@@ -11,9 +11,10 @@ Questo profilo raccoglie il progetto che sto scrivendo: insegnare a costruire un
 Una serie di repository e capitoli per chi parte da zero:
 
 1. **[Design system per sviluppare con l'AI](https://github.com/federicovecce/design-system-ai)**: come definire token, componenti e regole che guidano l'assistente AI verso un risultato coerente. *(in lavorazione)*
-2. **Fondamenta dell'app**: architettura, autenticazione, gestione dei dati. *(in programma)*
-3. **Funzionalità enterprise**: ruoli e permessi, audit, integrazioni, test. *(in programma)*
-4. **Deploy e manutenzione**: pipeline, monitoraggio, evoluzione del codice. *(in programma)*
+2. **Harness e spec-driven development**: come costruire l'ambiente che rende affidabile un agente AI (regole, strumenti, verifiche) e come scrivere la specifica prima del codice, lasciando che l'AI la implementi. *(in programma)*
+3. **Fondamenta dell'app**: architettura, autenticazione, gestione dei dati. *(in programma)*
+4. **Funzionalità enterprise**: ruoli e permessi, audit, integrazioni, test. *(in programma)*
+5. **Deploy e manutenzione**: pipeline, monitoraggio, evoluzione del codice. *(in programma)*
 
 ### 🛠️ Competenze principali
 
