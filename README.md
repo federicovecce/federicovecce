@@ -1,16 +1,16 @@
-## Hi there 👋
+## Ciao, sono [nome] 👋
 
-<!--
-**federicovecce/federicovecce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Bozza: sostituisci questo testo con una breve presentazione]
 
-Here are some ideas to get you started:
+- 🔭 Sto lavorando su: [progetto o obiettivo attuale]
+- 🌱 Sto imparando: [tecnologie o argomenti]
+- 🤝 Cerco collaborazioni su: [ambito]
+- 📫 Contatti: [email o link al blog, quando pronto]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Progetti in evidenza
+
+- [Nome progetto]: [descrizione in una riga]
+
+### Blog
+
+[Link al blog, quando pronto]
